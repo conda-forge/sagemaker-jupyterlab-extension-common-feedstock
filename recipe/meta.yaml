@@ -1,5 +1,5 @@
 {% set name = "sagemaker-jupyterlab-extension-common" %}
-{% set version = "0.5.3" %}
+{% set version = "0.5.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 6483e4a548c2271e4190fab5aaae2d25fc10ace7b0a4cb675adb24dab8a46465
+  sha256: bb3435e674f49e8e106c4310d5d4b563321d3214c2b10ab6d7438b72faca6c32
 
 build:
   noarch: python
